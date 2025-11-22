@@ -1,6 +1,6 @@
-Welcome to the ADCSsimulator wiki!
-
 # Getting Started
+Welcome to the ADCSsimulator wiki!
+## Setup Panel
 Setup panel lets you configure the parameters of your simulation. It allows you to:
 * Define the pointing mode
 * Toggle torque free environment 
@@ -13,5 +13,4 @@ Setup panel lets you configure the parameters of your simulation. It allows you 
 
 <img src="https://github.com/user-attachments/assets/614a805d-b029-4bb9-812c-20e630b2c8ab" />
 
-<img src="https://github.com/user-attachments/assets/279c8e34-327c-4c4a-93c4-1fdfbd16d16d" />
 
