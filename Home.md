@@ -13,4 +13,9 @@ Setup panel lets you configure the parameters of your simulation. It allows you 
 
 <img src="https://github.com/user-attachments/assets/614a805d-b029-4bb9-812c-20e630b2c8ab" />
 
+Running the simulation takes a few minutes, grab a beverage of your choice and please be patient. 
+
+<img src="https://github.com/user-attachments/assets/a76db970-4ebd-4724-bd94-a0382a516230" />
+
+
 
