@@ -1,6 +1,5 @@
-# Getting Started
 Welcome to the ADCSsimulator wiki!
-## Setup Panel
+# Setup Panel
 Setup panel lets you configure the parameters of your simulation. It allows you to:
 * Define the pointing mode
 * Toggle torque free environment 
@@ -20,7 +19,7 @@ Running the simulation takes a _**few minutes**_, grab a beverage of your choice
 
 <img src="https://github.com/user-attachments/assets/a76db970-4ebd-4724-bd94-a0382a516230" />
 
-## Animation Playback
+# Animation Playback
 This panel allows you to view the attitude motion of the spacecraft. The vertical scrubber lets you increase/decrease the playback speed. The 'animation time' scrubber lets you scrub through the animation time. The provided plots show:
 1. Angular momentum stored in reaction wheels.
 2. Roll-Pitch-Yaw (RPY) pointing error angles.
